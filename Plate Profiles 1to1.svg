@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400mm" height="380mm" viewBox="0 0 400 380">
+  
+  
+  
+
+  <g id="centerPlate" transform="scale(0.458716)" fill="none" stroke="#000000" stroke-width="0.6">
+    <path d="M208,112 L300,112 L300,127 L845,130 L845,150 L300,153 L300,178              C296,196 288,220 276,248 C258,292 230,330 196,346              C172,356 152,352 146,336 C141,322 152,308 168,310              C180,312 190,306 198,292 C214,262 222,228 224,196 L208,178 Z"></path>
+    
+    <circle cx="246" cy="126" r="4.578"></circle>
+    <circle cx="285" cy="122" r="4.578"></circle>
+    <circle cx="176" cy="330" r="4.578"></circle>
+    
+    <circle cx="256" cy="182" r="3.270"></circle>
+    <circle cx="272" cy="158" r="3.270"></circle>
+    
+    <circle cx="234" cy="200" r="5.450"></circle>
+  </g>
+  <text x="8" y="180" font-family="monospace" font-size="4" fill="#888888">CENTER PLATE — 6061 × 10 MM · HOLES: 3×Ø4.2 / 2×Ø3 H7 / 1×Ø5 · FORESTOCK NOSE CLAMPED BY MUZZLE BAND (NO PIN FITS UNDER CHANNEL) · CHANNEL + POCKETS PER SHEET 03 (3D FEATURES, NOT IN PROFILE)</text>
+
+  <g id="cheekDexter" transform="translate(0,140) scale(0.458716)" fill="none" stroke="#000000" stroke-width="0.6">
+    <path d="M198,98 L310,98 Q316,112 316,130 L614,134 Q632,150 618,166 L316,170 L304,176              C296,224 282,262 258,306 C240,336 218,356 194,362              C166,370 140,362 134,342 C128,320 148,304 168,308              C180,310 190,304 198,290 C214,260 222,226 224,198 L208,180 Z"></path>
+    <circle cx="246" cy="126" r="4.578"></circle>
+    <circle cx="285" cy="122" r="4.578"></circle>
+    <circle cx="176" cy="330" r="4.578"></circle>
+  </g>
+  <text x="8" y="322" font-family="monospace" font-size="4" fill="#888888">CHEEK (DEXTER SHOWN, MIRROR FOR SINISTER) — 12 MM · BARREL COVE R7.5 × 2.5 DP ALONG TOP EDGE, INNER FACE</text>
+
+  <g id="hammerAndFrizzen" transform="translate(160,300) scale(0.458716) translate(-240,-50)" fill="none" stroke="#000000" stroke-width="0.6">
+    <path d="M255,118 C248,96 256,70 286,54 Q294,56 292,64 C274,78 270,96 278,112 Z"></path>
+    <circle cx="264" cy="110" r="3.270"></circle>
+    <path d="M308,114 C316,100 328,96 336,102 C330,108 324,112 320,114 Z"></path>
+  </g>
+  <text x="160" y="345" font-family="monospace" font-size="4" fill="#888888">HAMMER (6 MM, PIVOT Ø3) + FRIZZEN (5 MM) — COSMETIC; TRACE FINAL CURVES FROM PERIOD REFERENCE</text>
+</svg>

@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>« Sans Malice » — Sheet Nº 04 · Lock &amp; Valve</title>
+<style>
+  :root {
+    --paper:#f6f1e3; --ink:#4c3f2e; --ox:#7a3324; --brass:#8a6b1f;
+    --faint:#a99c85; --hatch:#c8b898;
+  }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--paper); color:var(--ink);
+         font-family:"IBM Plex Mono","Consolas","Courier New",monospace;
+         font-size:13px; line-height:1.55; padding:34px 44px 60px; }
+  header { border-bottom:3px double var(--ink); padding-bottom:14px; margin-bottom:22px; }
+  .plate-no { font-size:11px; letter-spacing:3px; color:var(--ox); }
+  h1 { font-size:30px; letter-spacing:1px; font-weight:600; margin:6px 0 2px;
+       font-family:Georgia,"Times New Roman",serif; }
+  .subtitle { font-style:italic; font-family:Georgia,serif; font-size:15px; color:var(--ox); }
+  .stampline { display:flex; gap:28px; margin-top:10px; font-size:11px; letter-spacing:2px; }
+  .stampline span { border:1px solid var(--faint); padding:2px 10px; }
+  h2 { font-size:12px; letter-spacing:3px; color:var(--ox); border-bottom:1px solid var(--faint);
+       padding-bottom:4px; margin:34px 0 12px; }
+  h3 { font-size:12px; letter-spacing:2px; margin:16px 0 6px; }
+  figure { margin:14px 0 8px; overflow-x:auto; }
+  figcaption { font-size:11px; letter-spacing:2px; color:var(--ox); margin-bottom:8px; }
+  svg { max-width:100%; height:auto; display:block; background:#f9f5ea;
+        border:1px solid var(--hatch); }
+  table { border-collapse:collapse; width:100%; margin:8px 0 4px; font-size:12px; }
+  th, td { border:1px solid var(--hatch); padding:4px 9px; text-align:left; vertical-align:top; }
+  th { background:#efe7d2; letter-spacing:1px; font-weight:600; font-size:11px; }
+  td.num { font-variant-numeric:tabular-nums; }
+  .cols { display:grid; grid-template-columns:1fr 1fr; gap:30px; }
+  .cols3 { display:grid; grid-template-columns:1fr 1fr 1fr; gap:24px; }
+  @media (max-width:1000px){ .cols,.cols3 { grid-template-columns:1fr; } }
+  .note { background:#efe7d2; border-left:4px solid var(--ox); padding:10px 14px; margin:12px 0;
+          font-size:12px; }
+  .caveat { border:2px solid var(--ox); padding:12px 16px; margin:18px 0; }
+  .caveat b { color:var(--ox); }
+  ol,ul { margin:6px 0 6px 22px; }
+  li { margin-bottom:5px; }
+  .motto { text-align:center; font-family:Georgia,serif; font-style:italic; margin-top:44px;
+           color:var(--ox); font-size:14px; }
+  .small { font-size:11px; color:#6d5f4b; }
+  .tag { color:var(--brass); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="plate-no">FEUILLE Nº 04 · REV A · COMPANION TO SHEETS Nº 01–03 · SUPERSEDES: FIG.1 ITEMS 4–6, FIG.5 VALVE POCKET, FIG.6</div>
+  <h1>« Sans Malice » — Lock &amp; Valve</h1>
+  <div class="subtitle">The mechanism, at last with dimensions — hammer-strike valve in the manner of every honest CO₂ pistol since the Crosman</div>
+  <div class="stampline">
+    <span>DATUM: X0 = BREECH FACE · Y0 = BORE ℄ · Z0 = PLATE MID-PLANE</span>
+    <span>UNITS: MM · ±0.1 UNLESS NOTED</span>
+    <span>20 AUG 2026</span>
+  </div>
+</header>
+
+<div class="note">
+<b>ARCHITECTURE CHANGE (agreed):</b> the direct trigger-on-stem lever of Sheet 01 is <b>deleted</b>.
+With any buildable o-ring seat the cracking force is 80–120 N — no dueling trigger survives that
+through a 3:1 lever. Instead the <b>hammer strikes the valve</b>: the visible cock is keyed to a hidden
+3 mm steel <b>striker</b> rotating inside a through-slot in the center plate. Trigger only holds the sear
+notch (~0.8 kg, crisp). Theater becomes function; the physics stops caring about bottle temperature.
+</div>
+
+<h2>FIG. 11 — LOCK GEOMETRY, SIDE ELEVATION AT PLATE MID-PLANE · STRIKER SHOWN AT STRIKE, COCKED GHOSTED</h2>
+<figure>
+<svg viewBox="0 0 560 482" font-family="IBM Plex Mono,monospace" font-size="10">
+  <!-- mapping: px = 340 + 5.5x ; py = 210 - 5.5y -->
+  <defs>
+    <pattern id="hx" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="6" height="6" fill="none"/><line x1="0" y1="0" x2="0" y2="6" stroke="#c8b898" stroke-width="1"/>
+    </pattern>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#7a3324"/>
+    </marker>
+  </defs>
+
+  <!-- plate breech head outline (Rev B: ear at shaft, deepened forestock strip) -->
+  <path d="M109,140 L109,306 L156,348 L190,368 L228,368 L252,330 L288,330 L288,254
+           L505,254 L505,150 L340,150 L340,133 L310,105 L228,105 L200,120 L109,140 Z"
+        fill="#efe7d2" stroke="#4c3f2e" stroke-width="1.6"/>
+  <text x="112" y="100" fill="#6d5f4b">PLATE, BREECH HEAD (REV B)</text>
+
+  <!-- barrel tube y +-7.5 from x0 -->
+  <line x1="340" y1="169" x2="540" y2="169" stroke="#8a6b1f" stroke-width="2"/>
+  <line x1="340" y1="251" x2="540" y2="251" stroke="#8a6b1f" stroke-width="2"/>
+  <line x1="340" y1="174" x2="540" y2="174" stroke="#8a6b1f" stroke-width="1"/>
+  <line x1="340" y1="246" x2="540" y2="246" stroke="#8a6b1f" stroke-width="1"/>
+  <text x="452" y="163" fill="#8a6b1f">TUBE Ø15×Ø13</text>
+  <!-- breech insert x0..12, ID11 -->
+  <rect x="340" y="174" width="66" height="12" fill="#d9c48a" stroke="#8a6b1f"/>
+  <rect x="340" y="234" width="66" height="12" fill="#d9c48a" stroke="#8a6b1f"/>
+  <text x="342" y="200" fill="#8a6b1f" font-size="9">INSERT Ø13×Ø11 ×12</text>
+  <!-- ball at x18.4 -->
+  <circle cx="441" cy="210" r="35" fill="none" stroke="#7a3324" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <text x="418" y="214" fill="#7a3324">BALL Ø12.7</text>
+  <!-- detent plunger -->
+  <line x1="434" y1="290" x2="450" y2="252" stroke="#4c3f2e" stroke-width="3"/>
+  <text x="380" y="303" font-size="9">M3 SPRING PLUNGER</text>
+  <text x="380" y="315" font-size="9">@ X+17 · 40° · DEXTER</text>
+
+  <!-- plenum -->
+  <rect x="318" y="196" width="22" height="28" fill="#fff" stroke="#4c3f2e"/>
+
+  <!-- valve body: face(-14.2,0) tail(-33.9,-13.8) halfwidth 7 -->
+  <polygon points="240,179 284,241 154,286 110,224" fill="#e5d3a1" stroke="#8a6b1f" stroke-width="1.8"/>
+  <text x="150" y="262" fill="#8a6b1f">VALVE Ø14×24 @ 35°</text>
+  <!-- stem -->
+  <line x1="262" y1="210" x2="273" y2="202" stroke="#4c3f2e" stroke-width="4"/>
+  <circle cx="273" cy="202" r="3.5" fill="#4c3f2e"/>
+  <text x="280" y="222" font-size="9">STEM TIP S (−12.2,+1.5)</text>
+  <!-- transfer drilling face-port to plenum -->
+  <line x1="249" y1="192" x2="323" y2="210" stroke="#7a3324" stroke-width="2.5"/>
+  <text x="252" y="160" fill="#7a3324" font-size="9">TRANSFER Ø2.0 ← ENERGY CAP</text>
+  <line x1="296" y1="164" x2="288" y2="198" stroke="#7a3324" stroke-width="0.8"/>
+  <text x="356" y="268" font-size="9">PLENUM Ø5×4</text>
+  <line x1="332" y1="222" x2="368" y2="258" stroke="#4c3f2e" stroke-width="0.8"/>
+
+  <!-- capillary (hidden, sinister face groove) -->
+  <path d="M212,262 C200,320 190,352 186,392" stroke="#8a6b1f" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+  <text x="36" y="458" font-size="9" fill="#8a6b1f">CAPILLARY Ø4×Ø2.5 (SINISTER FACE GROOVE, HIDDEN) →</text>
+  <text x="36" y="470" font-size="9" fill="#8a6b1f">PIERCING HEAD AT CO₂ WELL, LOCTITE 638 + STAKE ×3 BOTH ENDS</text>
+
+  <!-- shaft P -->
+  <circle cx="224.5" cy="133" r="14" fill="#fff" stroke="#4c3f2e" stroke-width="1.6"/>
+  <circle cx="224.5" cy="133" r="3" fill="#4c3f2e"/>
+  <text x="196" y="116" font-size="9">SHAFT Ø5 H7 · P (−21,+14) · PLATE EAR REV B</text>
+
+  <!-- striker at strike: hub P, toe to S, breast to notch parked -->
+  <polygon points="224.5,133 236,140 271,199 262,208 230,146" fill="#9a938a" stroke="#4c3f2e" stroke-width="1.2" opacity="0.9"/>
+  <polygon points="224.5,133 216,143 174,204 165,196 213,138" fill="#9a938a" stroke="#4c3f2e" stroke-width="1.2" opacity="0.9"/>
+  <!-- striker cocked ghost: toe at (-5.7,14) -->
+  <polygon points="224.5,133 237,128 309,133 308,142 236,141" fill="none" stroke="#4c3f2e" stroke-width="1" stroke-dasharray="3 3"/>
+  <polygon points="224.5,133 214,127 178,193 186,199 220,140" fill="none" stroke="#4c3f2e" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="300" y="126" font-size="9">COCKED (+55°)</text>
+  <!-- notch at cock C(-29.5,+2) -->
+  <circle cx="177.8" cy="199" r="4" fill="none" stroke="#7a3324" stroke-width="1.6"/>
+  <text x="30" y="178" fill="#7a3324" font-size="9">NOTCH r15 · 0.8 DP · +3°</text>
+  <line x1="150" y1="183" x2="173" y2="196" stroke="#7a3324" stroke-width="0.8"/>
+
+  <!-- trigger: T(-33,-25) nose C(-29.5,2) knee(-39,-12) blade(-22,-40) -->
+  <circle cx="158.5" cy="347.5" r="8" fill="#fff" stroke="#4c3f2e" stroke-width="1.5"/>
+  <circle cx="158.5" cy="347.5" r="2.5" fill="#4c3f2e"/>
+  <path d="M158.5,347.5 L125.5,276 L177.8,199" stroke="#4c3f2e" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M158.5,347.5 L219,430 Q226,442 216,446" stroke="#4c3f2e" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <text x="20" y="395" font-size="9">TRIGGER PIVOT Ø3 H7 · T (−33,−25)</text>
+  <line x1="98" y1="386" x2="148" y2="354" stroke="#4c3f2e" stroke-width="0.8"/>
+  <text x="228" y="440" font-size="9">BLADE (IN GUARD BOW)</text>
+  <text x="56" y="270" font-size="9">CORRIDOR LEG</text>
+
+  <!-- safety -->
+  <circle cx="139.3" cy="295.3" r="13.75" fill="url(#hx)" stroke="#7a3324" stroke-width="1.6"/>
+  <text x="60" y="318" fill="#7a3324" font-size="9">SAFETY Ø5 (−36.5,−15.5)</text>
+  <text x="60" y="330" fill="#7a3324" font-size="9">BLOCKS CORRIDOR LEG</text>
+
+  <!-- datum axes -->
+  <line x1="340" y1="80" x2="340" y2="455" stroke="#7a3324" stroke-width="0.8" stroke-dasharray="8 4"/>
+  <line x1="60" y1="210" x2="545" y2="210" stroke="#7a3324" stroke-width="0.8" stroke-dasharray="8 4"/>
+  <text x="344" y="92" fill="#7a3324">X0 BREECH FACE</text>
+  <text x="500" y="205" fill="#7a3324">Y0 BORE ℄</text>
+
+  <!-- strike vector -->
+  <line x1="330" y1="152" x2="280" y2="197" stroke="#7a3324" stroke-width="1.6" marker-end="url(#ar)"/>
+  <text x="332" y="146" fill="#7a3324" font-size="9">TOE VELOCITY ∥ STEM (±2°)</text>
+</svg>
+<figcaption>THE COCK (EXTERNAL, PETG + 2×M8 NUT INSERTS ≈13 g) IS KEYED TO THE SAME Ø5 SHAFT — NOT DRAWN. STRIKER RUNS IN A THROUGH-SLOT (FIG. 14). OVERTRAVEL STOP = SLOT END FACE, SET FOR 1.2 MAX STEM LIFT.</figcaption>
+</figure>
+
+<div class="cols">
+<div>
+<h3>COORDINATES &amp; TRAVELS (DATUM FRAME)</h3>
+<table>
+<tr><th>Item</th><th>Value</th></tr>
+<tr><td>Shaft P — Ø5 H7, silver steel</td><td class="num">(−21.0, +14.0)</td></tr>
+<tr><td>Striker toe radius / strike point S</td><td class="num">15.3 / (−12.2, +1.5)</td></tr>
+<tr><td>Sear notch: radius, pos. at cock, depth, face</td><td class="num">15.0 · (−29.5, +2.0) · 0.8 · +3°</td></tr>
+<tr><td>Cock rotation, full-cock → strike</td><td class="num">55°</td></tr>
+<tr><td>Trigger pivot T — Ø3 H7</td><td class="num">(−33.0, −25.0)</td></tr>
+<tr><td>Trigger arms: nose / blade (from T)</td><td class="num">27.2 / 18.6</td></tr>
+<tr><td>Safety cross-bolt Ø5, detent dimples ea. side</td><td class="num">(−36.5, −15.5)</td></tr>
+<tr><td>Valve axis ∠ to bore (rising fwd) / face ctr / tail ctr</td><td class="num">35° · (−14.2, 0.0) · (−33.9, −13.8)</td></tr>
+<tr><td>Max stem lift (slot-end stop)</td><td class="num">1.2</td></tr>
+<tr><td>Striker-rest gap to stem (dome-nut set)</td><td class="num">0.3–0.5</td></tr>
+<tr><td>Ball seat (insert rim) / ball ctr / plunger</td><td class="num">X+12 · X+18.4 · X+17 @40°</td></tr>
+</table>
+</div>
+<div>
+<h3>FORCE &amp; ENERGY BUDGET — PAPER VALUES, VERIFY ON BUILD</h3>
+<table>
+<tr><th>Quantity</th><th>Value</th></tr>
+<tr><td>Seat seal line (3×1.5 o-ring on Ø3.2 orifice)</td><td class="num">≈ Ø4.3</td></tr>
+<tr><td>Cracking force @57 bar / @80 bar (+4 N spring)</td><td class="num">87 N / 121 N</td></tr>
+<tr><td>Striker energy required / design target</td><td class="num">≥0.15 J / 0.20 J</td></tr>
+<tr><td>Mainspring: stored over 55° / torque at cock</td><td class="num">0.25 J / ≈0.40 N·m</td></tr>
+<tr><td>Notch normal force @ r15</td><td class="num">≈27 N</td></tr>
+<tr><td>Release force (polished, oiled, +3°)</td><td class="num">≈5.4 N</td></tr>
+<tr><td><b>Trigger pull</b> (×27.2/18.6)</td><td class="num"><b>≈0.8 kg</b> — tune via notch angle 2–6°</td></tr>
+<tr><td>Dwell / cap</td><td class="num">5–7 ms / Ø2.0 port, choked</td></tr>
+</table>
+<p class="small">Mainspring: torsion coil on the Ø5 shaft, 1.25 music wire, ~6 turns, leg anchored in dexter-cheek boss — energy is the spec, turns are the starting point. Trigger return: 0.6 wire torsion at T. Poppet spring: 0.5 wire, Ø6, ≈4 N preload.</p>
+</div>
+</div>
+
+<h2>FIG. 12 — VALVE CARTRIDGE, LONGITUDINAL SECTION · BRASS BAR Ø14 · DRILL-PRESS ONLY</h2>
+<figure>
+<svg viewBox="0 0 640 345" font-family="IBM Plex Mono,monospace" font-size="10">
+  <!-- scale 9 px/mm, face at x=130, axis at y=150 -->
+  <defs>
+    <pattern id="hb" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="7" height="7" fill="#e5d3a1"/><line x1="0" y1="0" x2="0" y2="7" stroke="#b99b55" stroke-width="1.1"/>
+    </pattern>
+  </defs>
+  <!-- body OD14: y 87..213, len 24: x130..346 -->
+  <rect x="130" y="87" width="216" height="126" fill="url(#hb)" stroke="#4c3f2e" stroke-width="1.6"/>
+  <!-- internal bores (white) -->
+  <rect x="130" y="135.6" width="27" height="28.8" fill="#f9f5ea"/>              <!-- guide Ø3.2 x3 -->
+  <rect x="157" y="127.5" width="36" height="45" fill="#f9f5ea"/>                <!-- gallery Ø5 x4 -->
+  <rect x="193" y="135.6" width="27" height="28.8" fill="#f9f5ea"/>              <!-- seat Ø3.2 x3 -->
+  <rect x="220" y="109.5" width="108" height="81" fill="#f9f5ea"/>               <!-- chamber Ø9 x12 -->
+  <rect x="292" y="118.5" width="54" height="63" fill="#f2ead6"/>                <!-- M8 tap zone -->
+  <text x="296" y="114" font-size="9">M8×1 TAP ×6</text>
+  <!-- exhaust in face web, offset r4: hole Ø2 at y ~ 150-36=114 -->
+  <rect x="130" y="105" width="27" height="18" fill="#f9f5ea"/>
+  <text x="60" y="100" font-size="9" fill="#7a3324">EXHAUST Ø2.0</text>
+  <line x1="118" y1="103" x2="136" y2="112" stroke="#7a3324" marker-end="url(#ar)"/>
+  <!-- o-ring gland on face -->
+  <rect x="127" y="102" width="4" height="24" fill="none" stroke="#7a3324" stroke-width="1.4"/>
+  <text x="24" y="126" font-size="9" fill="#7a3324">GLAND Ø6×0.7</text>
+  <text x="24" y="137" font-size="9" fill="#7a3324">O-RING 4×1</text>
+  <!-- poppet: stem through, head in chamber -->
+  <rect x="98" y="141" width="122" height="18" fill="#c9a24a" stroke="#4c3f2e"/> <!-- stem -->
+  <rect x="160" y="143.5" width="58" height="13" fill="#d9c48a" stroke="#4c3f2e"/> <!-- relieved 2.2 -->
+  <rect x="220" y="125" width="18" height="50" fill="#c9a24a" stroke="#4c3f2e"/>  <!-- head Ø5.5 -->
+  <circle cx="216" cy="131" r="6" fill="none" stroke="#7a3324" stroke-width="3"/> <!-- o-ring -->
+  <circle cx="216" cy="169" r="6" fill="none" stroke="#7a3324" stroke-width="3"/>
+  <rect x="74" y="138" width="24" height="24" fill="#c9a24a" stroke="#4c3f2e"/>   <!-- dome nut -->
+  <!-- spring -->
+  <path d="M240,150 l8,-22 l8,44 l8,-44 l8,44 l8,-44 l8,44 l8,-22" stroke="#6d5f4b" stroke-width="2" fill="none"/>
+  <text x="240" y="187" font-size="9">SPRING Ø6 · 0.5 WIRE · ≈4 N</text>
+  <!-- inlet plug -->
+  <rect x="310" y="121" width="36" height="58" fill="#d9c48a" stroke="#4c3f2e"/>
+  <rect x="346" y="141" width="16" height="18" fill="#f9f5ea" stroke="#4c3f2e"/>
+  <text x="370" y="134" font-size="9">PLUG: M8×1 SET SCREW,</text>
+  <text x="370" y="146" font-size="9">DRILLED Ø2.5 = SPRING</text>
+  <text x="370" y="158" font-size="9">SEAT + GAS INLET</text>
+  <!-- radial fill port at z16: x=130+144=274 -->
+  <rect x="255.5" y="213" width="37" height="30" fill="#f9f5ea" stroke="#4c3f2e"/>
+  <text x="300" y="240" font-size="9">RADIAL Ø4.1 @ Z16</text>
+  <!-- zone legend (top-left) + circled markers above each zone -->
+  <text x="24" y="22" font-size="9">① FACE WEB 3 — GUIDE Ø3.2</text>
+  <text x="24" y="34" font-size="9">② GALLERY Ø5 × 4</text>
+  <text x="24" y="46" font-size="9">③ SEAT WEB 3 — ORIFICE Ø3.2</text>
+  <text x="24" y="58" font-size="9">④ CHAMBER Ø9 × 12 (Σ ≈ 0.95 cc)</text>
+  <text x="139" y="82" font-size="9">①</text>
+  <text x="171" y="82" font-size="9">②</text>
+  <text x="202" y="82" font-size="9">③</text>
+  <text x="266" y="82" font-size="9">④</text>
+  <!-- stem callouts -->
+  <text x="24" y="260" font-size="9">POPPET: M3×20 BRASS SCREW · SHANK FILED/RELIEVED TO Ø2.2 OVER SEAT ZONE (5 LG)</text>
+  <text x="24" y="272" font-size="9">SEAT SEAL: O-RING 3×1.5 UNDER HEAD, CLOSES ON SEAT WEB — PRESSURE ASSISTS ✓ FAIL-SAFE</text>
+  <text x="24" y="284" font-size="9">FLOW AT SEAT: Ø3.2/Ø2.2 ANNULUS = 4.2 mm² ≈ Ø2.3 EQ — TRANSFER PORT Ø2.0 REMAINS THE CAP</text>
+  <text x="24" y="296" font-size="9">M3 DOME NUT = STRIKE FACE + STEM-PROTRUSION ADJUST (LOCK WITH A DAB, RE-CHECK AT TIMING)</text>
+  <text x="24" y="308" font-size="9">RADIAL PORT: CAPILLARY POTTED 8 DP, LOCTITE 638 · STAKE ×3 AFTER FULL CURE · PROOF 15 MIN</text>
+  <!-- dims -->
+  <line x1="130" y1="332" x2="346" y2="332" stroke="#4c3f2e" marker-end="url(#ar)" marker-start="url(#ar)"/>
+  <text x="222" y="327" text-anchor="middle">24.0</text>
+  <line x1="600" y1="87" x2="600" y2="213" stroke="#4c3f2e" marker-end="url(#ar)" marker-start="url(#ar)"/>
+  <text x="606" y="153">Ø14</text>
+  <text x="400" y="327" font-size="9">SECTION SCALE 9:1 · STEM SHOWN CLOSED</text>
+</svg>
+<figcaption>MACHINING: (1) FACE BORE Ø3.2 → Ø5 C'BORE ×4 → SEAT Ø3.2, ONE CHUCKING, V-BLOCK · (2) FLIP: CHAMBER Ø9 ×12 (STEP-DRILL 5→7→9) · (3) TAIL M8×1 TAP · (4) EXHAUST Ø2 + GLAND Ø6 ON FACE @ R4 · (5) RADIAL Ø4.1 · (6) DEBURR EVERYTHING, SOAP-TEST THE PLUG. COAXIALITY ±0.15 IS ENOUGH — THE O-RING FORGIVES.</figcaption>
+</figure>
+
+<h2>FIG. 13 — GAS TRAIN, BUTT TO MUZZLE · EVERY JOINT NAMED &amp; SEALED</h2>
+<figure>
+<svg viewBox="0 0 660 150" font-family="IBM Plex Mono,monospace" font-size="10">
+  <g stroke="#4c3f2e" fill="#efe7d2" stroke-width="1.4">
+    <rect x="10"  y="45" width="88"  height="46"/>
+    <rect x="118" y="45" width="96"  height="46"/>
+    <rect x="234" y="45" width="88"  height="46"/>
+    <rect x="342" y="45" width="96"  height="46"/>
+    <rect x="458" y="45" width="88"  height="46"/>
+    <rect x="566" y="45" width="84"  height="46"/>
+  </g>
+  <g fill="#4c3f2e">
+    <text x="18"  y="63">12 g CO₂ IN</text><text x="18"  y="76">QUICK-CHANGER</text>
+    <text x="126" y="63">ASA BLOCK</text><text x="126" y="76">(WELL HEAD)</text>
+    <text x="242" y="63">CAPILLARY</text><text x="242" y="76">Ø4×Ø2.5</text>
+    <text x="350" y="63">VALVE Ø14</text><text x="350" y="76">CHAMBER 0.95cc</text>
+    <text x="466" y="63">TRANSFER</text><text x="466" y="76">Ø2.0 · CAP</text>
+    <text x="574" y="63">PLENUM +</text><text x="574" y="76">BALL / BORE</text>
+  </g>
+  <g stroke="#7a3324" stroke-width="2">
+    <line x1="98"  y1="68" x2="118" y2="68" marker-end="url(#ar)"/>
+    <line x1="214" y1="68" x2="234" y2="68" marker-end="url(#ar)"/>
+    <line x1="322" y1="68" x2="342" y2="68" marker-end="url(#ar)"/>
+    <line x1="438" y1="68" x2="458" y2="68" marker-end="url(#ar)"/>
+    <line x1="546" y1="68" x2="566" y2="68" marker-end="url(#ar)"/>
+  </g>
+  <g fill="#7a3324" font-size="9">
+    <text x="72"  y="110">J1: ASA THREAD</text><text x="72" y="122">(COMMERCIAL)</text>
+    <text x="190" y="110">J2: NPT PLUG,</text><text x="190" y="122">POT 8 DP L638</text>
+    <text x="308" y="110">J3: POT 8 DP</text><text x="308" y="122">L638</text>
+    <text x="422" y="110">J4: FACE JOINT,</text><text x="422" y="122">O-RING 4×1</text>
+    <text x="540" y="110">J5: EPOXY BED +</text><text x="540" y="122">SHOULDER (SH.03)</text>
+  </g>
+  <text x="10" y="20" fill="#4c3f2e">ALWAYS AT BOTTLE PRESSURE: CHANGER → CHAMBER. PRESSURIZED ONLY ~7 ms/SHOT: TRANSFER → BORE.</text>
+</svg>
+<figcaption>CAPILLARY RUNS IN A Ø4 GROOVE ON THE <b>SINISTER PLATE FACE</b>, UNDER THE CHEEK — IT NEVER CROSSES THE LOCK PLANE. BLOW-OUT LOAD ON A POTTED Ø4 JOINT @80 BAR ≈ 10 N vs ~kN OF L638 SHEAR: FINE. LEAK-TEST J1–J4 SOAPY, CHEEKS OFF, BEFORE THE LOCK GOES IN.</figcaption>
+</figure>
+
+<h2>FIG. 14 — CENTER PLATE REV B · DELTAS ONLY, RED = ADD/CUT, ✕ = DELETE</h2>
+<figure>
+<svg viewBox="0 0 640 340" font-family="IBM Plex Mono,monospace" font-size="9">
+  <!-- delta list on clear ground, profile drawn below it -->
+  <g transform="translate(-50,80) scale(0.55)" fill="#efe7d2" stroke="#4c3f2e" stroke-width="1.4">
+    <path d="M208,112 L300,112 L300,127 L845,130 L845,150 L300,153 L300,178
+             C296,196 288,220 276,248 C258,292 230,330 196,346
+             C172,356 152,352 146,336 C141,322 152,308 168,310
+             C180,312 190,306 198,292 C214,262 222,228 224,196 L208,178 Z"/>
+  </g>
+  <g transform="translate(-50,80) scale(0.55)">
+    <!-- Rev B: ear -->
+    <path d="M246,112 Q254,96 268,98 Q280,100 282,112 Z" fill="#f4c9b4" stroke="#7a3324" stroke-width="1.6"/>
+    <!-- Rev B: lock mortise through-slot (striker sweep + trigger nose) -->
+    <path d="M250,124 Q268,120 276,134 Q282,146 270,158 L258,176 Q250,190 240,196
+             Q232,200 230,190 L236,168 Q240,148 250,124 Z"
+          fill="url(#hx)" stroke="#7a3324" stroke-width="1.6"/>
+    <!-- Rev B: valve through-band 14 wide @35deg -->
+    <path d="M262,148 L278,160 L232,224 L216,212 Z" fill="url(#hx)" stroke="#7a3324" stroke-width="1.6"/>
+    <!-- Rev B: trigger blade slot to edge -->
+    <path d="M244,196 L252,192 L266,232 L258,236 Z" fill="url(#hx)" stroke="#7a3324" stroke-width="1.4"/>
+    <!-- deleted old valve pocket -->
+    <g stroke="#7a3324" stroke-width="2"><line x1="284" y1="140" x2="312" y2="168"/><line x1="312" y1="140" x2="284" y2="168"/></g>
+    <!-- deepened forestock strip -->
+    <path d="M300,153 L628,155 L628,171 L300,178 Z" fill="#f4c9b4" stroke="#7a3324" stroke-width="1.2"/>
+    <!-- rear edge bump at wrist -->
+    <path d="M208,150 L200,158 L202,182 L208,178 Z" fill="#f4c9b4" stroke="#7a3324" stroke-width="1.2"/>
+  </g>
+  <g fill="#7a3324">
+    <text x="16" y="18">① EAR: CARRIES SHAFT Ø5 H7 AT (−21,+14) — WAS ABOVE PROFILE</text>
+    <text x="16" y="32">② LOCK MORTISE: THROUGH-SLOT, STRIKER SWEEP + TRIGGER NOSE + CLEARANCE 1.5/SIDE — PLAIN 2D CUT</text>
+    <text x="16" y="46">③ VALVE BAND: 14 WIDE THRU @35°, CHEEK COVES R7 CLAMP BODY (AS BARREL) · RETAIN: Ø3 CROSS-PIN AT TAIL</text>
+    <text x="16" y="60">④ TILTED SPOT-FACE Ø16 ⊥ VALVE AXIS + TRANSFER Ø2 TO PLENUM (2 SETUPS, PLATE TILTED IN VISE)</text>
+    <text x="16" y="74">⑤ ✕ DELETE: OLD "VALVE POCKET 26×22" + BOTH ORIGINAL Ø3 TRIGGER/SEAR PIVOTS — SEE FIG. 11 COORDS</text>
+    <text x="16" y="88">⑥ FORESTOCK STRIP DEEPENED TO 19 TALL (X0..+150, UNDER CHEEKS) — CARRIES PLUNGER BOSS + STIFFNESS</text>
+    <text x="16" y="102">⑦ REAR-EDGE BUMP AT WRIST +3 (UNDER CHEEK) — CORRIDOR WEB FOR TRIGGER LEG</text>
+    <text x="426" y="216">CO₂ WELL, THROUGH-BOLTS, GUARD:</text>
+    <text x="426" y="228">UNCHANGED — PER SHEET 03.</text>
+  </g>
+  <text x="426" y="170" fill="#6d5f4b">⚠ CHEEKS AT BREECH = SEMI-STRUCTURAL</text>
+  <text x="426" y="182" fill="#6d5f4b">(THEY BRIDGE THE MORTISE): 6 PERIMETERS</text>
+  <text x="426" y="194" fill="#6d5f4b">THERE + ALL 3 BOLTS AT 2 N·m.</text>
+</svg>
+<figcaption>THE 1:1 PROFILE SVG OF SHEETS 01–03 REMAINS THE CUTTING TEMPLATE FOR THE OUTLINE; APPLY THESE DELTAS. NOTE: THE "OVERALL ≈385" OF SHEET 01 MEASURES ≈326 ON THE 1:1 TEMPLATE — THE TEMPLATE IS AUTHORITATIVE.</figcaption>
+</figure>
+
+<div class="cols">
+<div>
+<h2>ADDED BILL OF MATERIALS</h2>
+<table>
+<tr><th>Part</th><th>Spec / source</th></tr>
+<tr><td>Projectile (finally a real one)</td><td>.50 cal rubber balls, T4E/HDR50-type, Ø12.7, ~1.0 g — airsoft/defense shops, EU-common</td></tr>
+<tr><td>Valve body</td><td>Brass bar Ø14 (or hex 14 A/F) × 100 (spares!)</td></tr>
+<tr><td>Breech insert</td><td>Brass tube Ø13×Ø11 × 12 — ball seat, epoxied</td></tr>
+<tr><td>Poppet + strike face</td><td>M3×20 brass screw + M3 brass dome nut</td></tr>
+<tr><td>Inlet plug</td><td>M8×1 brass set screw, drilled Ø2.5</td></tr>
+<tr><td>Capillary</td><td>Brass tube Ø4×Ø2.5 × 60 + Loctite 638</td></tr>
+<tr><td>Well interface</td><td>Paintball ASA adapter, 1/8 NPT F out, + drilled NPT plug</td></tr>
+<tr><td>O-rings (add)</td><td>3×1.5 (seat), 4×1 (face joint) — NBR 70</td></tr>
+<tr><td>Ball detent</td><td>M3 spring plunger, nylon ball tip</td></tr>
+<tr><td>Shaft &amp; pins</td><td>Silver steel Ø5×40 (shaft, D-flat filed), Ø3×30 (trigger)</td></tr>
+<tr><td>Striker + trigger</td><td>3 mm mild steel offcut — hacksaw + files, or laser/waterjet from the SCAD DXF</td></tr>
+<tr><td>Springs</td><td>Music wire: 1.25 (main), 0.6 (trigger), 0.5 (poppet)</td></tr>
+</table>
+</div>
+<div>
+<h2>ASSEMBLY &amp; TIMING — REPLACES SHEET 03 STEPS 1 &amp; 4</h2>
+<ol>
+<li>Machine valve per Fig. 12; bench-test alone: plug the exhaust with a finger-clamped pad, gas up via capillary stub, press stem — crisp crack, instant reseat, no weep at plug or port.</li>
+<li>Cut lock mortise, valve band, tilted spot-face, transfer Ø2 (Fig. 14) before any epoxy work.</li>
+<li>Barrel + insert epoxy-bed (Sheet 03), pin-light check bore ⟷ plenum ⟷ transfer.</li>
+<li>Valve into band, face o-ring 4×1 in gland, cross-pin tail. Capillary: pot valve end, route sinister groove, pot ASA end. Cure 24 h (L638 full strength).</li>
+<li>Leak test J1–J4, soapy, cheeks off, plate in vise.</li>
+<li>Shaft + striker (D-flat), trigger, springs, safety. Dry-cycle 50×: cock, fire, watch the toe land square on the dome nut.</li>
+<li><b>Timing:</b> striker resting on slot stop → set dome nut for 0.3–0.5 gap to toe (feeler). Lock the nut with a dab of medium threadlocker.</li>
+<li>Cock exterior onto shaft flat, cheeks on, 2 N·m.</li>
+<li>First gas-up per Sheet 03 chrono ceremony: string, vise, cover. Always.</li>
+</ol>
+<h2>TUNE POINTS (IN ORDER)</h2>
+<ul>
+<li><b>Velocity low:</b> open transfer +0.1/pass (one-way!), then +0.2 stem lift via slot stop.</li>
+<li><b>Valve buzzes / double-taps:</b> stronger poppet spring, or reduce striker rebound (heavier cock insert).</li>
+<li><b>Trigger heavy:</b> polish notch, reduce face angle toward +2° — never below +2 (that way lies an unsafe sear).</li>
+<li><b>Trigger light / follows:</b> face angle toward +6°, deepen notch to 1.0.</li>
+</ul>
+</div>
+</div>
+
+<div class="caveat">
+<b>PAPER-NUMBERS CAVEAT.</b> Crack force, spring energies and pull weight above are computed, not measured
+— the o-ring seat contact line especially is ±0.3 mm which swings crack force ±15%. The geometry is
+self-compensating (hammer-strike doesn't care), but <b>chrono every change</b>, log port Ø and velocity in
+pencil inside the cheek per Sheet 03. Legal (BE): CO₂/air launchers are freely available at 18+, with
+7.5 J the authorization threshold — we cap at 3 J. No carrying in public without legitimate reason.
+</div>
+
+<div class="motto">« Le chien mord enfin. » — The hammer finally bites. · Sheets Nº 01 · 02 · 03</div>
+
+</body>
+</html>
